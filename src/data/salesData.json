@@ -1,0 +1,42 @@
+[
+{"year": 2022, "month": "Jan", "sales": 12500},
+{"year": 2022, "month": "Feb", "sales": 9800},
+{"year": 2022, "month": "Mar", "sales": 14300},
+{"year": 2022, "month": "Apr", "sales": 11800},
+{"year": 2022, "month": "May", "sales": 15200},
+{"year": 2022, "month": "Jun", "sales": 16750},
+{"year": 2022, "month": "Jul", "sales": 14200},
+{"year": 2022, "month": "Aug", "sales": 13100},
+{"year": 2022, "month": "Sep", "sales": 15600},
+{"year": 2022, "month": "Oct", "sales": 17000},
+{"year": 2022, "month": "Nov", "sales": 18900},
+{"year": 2022, "month": "Dec", "sales": 20500},
+
+
+{"year": 2023, "month": "Jan", "sales": 15800},
+{"year": 2023, "month": "Feb", "sales": 13200},
+{"year": 2023, "month": "Mar", "sales": 16200},
+{"year": 2023, "month": "Apr", "sales": 17900},
+{"year": 2023, "month": "May", "sales": 19800},
+{"year": 2023, "month": "Jun", "sales": 22000},
+{"year": 2023, "month": "Jul", "sales": 20500},
+{"year": 2023, "month": "Aug", "sales": 18800},
+{"year": 2023, "month": "Sep", "sales": 21400},
+{"year": 2023, "month": "Oct", "sales": 23300},
+{"year": 2023, "month": "Nov", "sales": 24800},
+{"year": 2023, "month": "Dec", "sales": 26200},
+
+
+{"year": 2024, "month": "Jan", "sales": 17500},
+{"year": 2024, "month": "Feb", "sales": 16800},
+{"year": 2024, "month": "Mar", "sales": 19000},
+{"year": 2024, "month": "Apr", "sales": 20500},
+{"year": 2024, "month": "May", "sales": 21800},
+{"year": 2024, "month": "Jun", "sales": 23500},
+{"year": 2024, "month": "Jul", "sales": 22100},
+{"year": 2024, "month": "Aug", "sales": 20900},
+{"year": 2024, "month": "Sep", "sales": 23800},
+{"year": 2024, "month": "Oct", "sales": 25200},
+{"year": 2024, "month": "Nov", "sales": 26900},
+{"year": 2024, "month": "Dec", "sales": 28900}
+]
